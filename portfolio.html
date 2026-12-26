@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  	<head>
+	<head>
 		<title>Portfolio // Caleb Likens // UI / UX Engineer, Developer, Designer</title>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width">
@@ -11,366 +11,198 @@
 		<meta name="owner" content="Caleb Likens">
 		<meta name="robots" content="index,follow">
 		<meta name="googlebot" content="index,follow">
-		<meta http-equiv="x-ua-compatible" content="ie=edge">
 		<meta name="format-detection" content="telephone=no">
-        <link rel="stylesheet" href="./backup.css">
 		<link rel="icon" sizes="192x192" href="./img/icon.png">
 		<link rel="apple-touch-icon" href="./img/icon.png">
+		<script>document.documentElement.classList.add('js')</script>
 	</head>
 	<body>
-		<div class="master">
-			<main class="main">
-				<div class="portfolio">
+		<div class="master overflow-hidden text-lg leading-normal tracking-[-.02em]">
+			<!-- @header portfolio -->
+			<main id="main" tabindex="-1" class="outline-none">
+				<h1 class="px-gutter pb-8 pt-11 text-display font-bold tracking-tightest">Examples of work</h1>
 
-					<h1 class="portfolio__heading">Examples of Work</h1>
+				<section class="pb-[clamp(3.75rem,7vw,6.25rem)]" aria-label="Featured projects">
+					<div class="rack" data-rack>
+						<a class="pane" href="#icar"><img class="object-[50%_30%]" src="./img/icar.webp" srcset="./img/icar.webp 800w, ./img/icar-large.webp 1600w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="594" alt=""><span class="pane-label"><span>ICAR</span></span></a>
+						<a class="pane" href="#gva"><img class="object-[50%_40%]" src="./img/gva.webp" srcset="./img/gva.webp 800w, ./img/gva-large.webp 1600w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="594" alt=""><span class="pane-label"><span>US Gun Violence</span></span></a>
+						<a class="pane" href="#typeracer"><img class="object-bottom" src="./img/typeracer.webp" srcset="./img/typeracer.webp 800w, ./img/typeracer-large.webp 1053w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="602" alt=""><span class="pane-label"><span>Type Racer</span></span></a>
+						<a class="pane" href="#hazviewer"><img class="object-center" src="./img/hazviewer.webp" srcset="./img/hazviewer.webp 800w, ./img/hazviewer-large.webp 1214w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="540" alt=""><span class="pane-label"><span>HAZViewer</span></span></a>
+					</div>
+					<div class="projects">
+						<section id="icar" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2">
+							<div>
+								<h2 class="text-title font-bold tracking-[-.07em]">ICAR</h2>
+								<p class="mt-4"><a class="fill-link arrow-link" href="https://icar.likens.dev">icar.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="grid max-w-measure content-start gap-4">
+								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">Focused on what incident commanders need during an emergency to increase situational awareness</p>
+								<p class="text-soft">Incident Command Augmented Reality, an interactive prototype built from class project research. Presented to potential users for feedback and ideas, with reports and presentations for class and sponsor. Built over about two months.</p>
+								<p class="text-mute">React, Vite, CesiumJS</p>
+							</div>
+						</section>
+						<section id="gva" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
+							<div>
+								<h2 class="text-title font-bold tracking-[-.07em]">US Gun Violence, <span class="whitespace-nowrap">2014–2017</span></h2>
+								<p class="mt-4"><a class="fill-link arrow-link" href="https://gva.likens.dev">gva.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="grid max-w-measure content-start gap-4">
+								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">3D visualization summarizing about 220,000 gun violence incidents</p>
+								<p class="text-soft">Created a Python web scraper to convert Gun Violence Archive’s data into a standardized format. Chose 3D to provide another level of detail not normally found in visualizations. Built over two months.</p>
+								<p class="text-mute">Python, TypeScript, CesiumJS, Mapbox, Highcharts, Tailwind</p>
+							</div>
+						</section>
+						<section id="typeracer" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
+							<div>
+								<h2 class="text-title font-bold tracking-[-.07em]">Type Racer</h2>
+								<p class="mt-4"><a class="fill-link arrow-link" href="https://typeracer.likens.dev">typeracer.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="grid max-w-measure content-start gap-4">
+								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">“Edutainment” game prototype that helps teach users how to touch type</p>
+								<p class="text-soft">Designed as a throwback to 80s arcade games, applying serious game and simulation ideas to entertain and educate players. Built over about two weeks.</p>
+								<p class="text-mute">JavaScript, CSS</p>
+							</div>
+						</section>
+						<section id="hazviewer" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
+							<div>
+								<h2 class="text-title font-bold tracking-[-.07em]">HAZViewer</h2>
+								<p class="mt-4"><a class="fill-link arrow-link" href="https://hazviewer.likens.dev">hazviewer.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="grid max-w-measure content-start gap-4">
+								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">Digital representation of a physical prototype for an augmented reality experience</p>
+								<p class="text-soft">Helped users understand the product flow and give feedback during evaluations. Built over a week.</p>
+								<p class="text-mute">JavaScript, CSS</p>
+							</div>
+						</section>
+					</div>
+				</section>
 
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'Type Racer' Game Prototype</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Prototype" href="https://typeracer.likens.dev" target="_blank">
-									<span>typeracer.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
-							</div>
-							<ul class="portfolio__item-list">
-								<li>Created a concept "edutainment" game prototype to help teach users how to touch type</li>
-								<li>Designed to be a throwback to 80s arcade games</li>
-								<li>Built over the course of about two weeks</li>
-								<li>Applied serious game and simulation ideas to entertain and educate players</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Javascript</li>
-									<li>CSS3</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-								</ul>
-							</div>
-						</div>
-					</section>
+				<section class="inverse flex flex-wrap items-end justify-between gap-x-16 gap-y-5 px-gutter py-[clamp(2.75rem,5vw,4.5rem)]">
+					<h2 class="text-statement font-bold tracking-[-.055em]">Since 2019 I’ve worked on defense software at RTX</h2>
+					<p><a class="fill-link arrow-link" href="/about">about<!-- @arrow --></a></p>
+				</section>
 
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'LifeLine' Prototype Application</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Prototype" href="https://lifeline.likens.dev" target="_blank">
-									<span>lifeline.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
+				<section class="px-gutter pt-section">
+					<!-- @title More prototypes -->
+					<ul class="pt-5">
+						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
+							<div>
+								<h3 class="text-title font-bold tracking-[-.07em]">London Cholera</h3>
+								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://cholera.likens.dev">cholera.likens.dev<!-- @arrow --></a></p>
 							</div>
-							<ul class="portfolio__item-list">
-								<li>Created a dynamic and interactive prototype from my group's low-fidelity sketches for class assignment</li>
-								<li>Utilized theoretical and random data to populate screens</li>
-								<li>Implemented a 3D render of the potential product</li>
-								<li>Ran usability tests and received feedback from questionnaires</li>
-								<li>Implemented a small analytics suite to attempt to track user routes</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>React</li>
-									<li>CSS3, BEM</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-									<li>Google Analytics</li>
-								</ul>
+							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
+								<p class="text-soft">Interactive visualization of the 1854 London cholera outbreak, with controls for understanding its effects. Applies color theory and accessibility practices.</p>
+								<p class="text-mute">D3.js, Vite, Tailwind</p>
 							</div>
-						</div>
-					</section>
+							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-[20%_40%]" src="./img/cholera.webp" width="800" height="595" alt="" loading="lazy"></div>
+						</li>
+						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
+							<div>
+								<h3 class="text-title font-bold tracking-[-.07em]">LifeLine</h3>
+								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://lifeline.likens.dev">lifeline.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
+								<p class="text-soft">Interactive prototype built from group sketches, with a 3D render of the potential product. Ran usability tests and collected feedback from questionnaires.</p>
+								<p class="text-mute">React, CSS, BEM, Google Analytics</p>
+							</div>
+							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-center" src="./img/lifeline.webp" width="800" height="607" alt="" loading="lazy"></div>
+						</li>
+						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
+							<div>
+								<h3 class="text-title font-bold tracking-[-.07em]">AllCard</h3>
+								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://allcard.likens.dev">allcard.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
+								<p class="text-soft">“Digital card” interface to complement a physical prototype, tested on a small screen about the size of a playing card. Built over a weekend.</p>
+								<p class="text-mute">JavaScript, CSS, 3.5-inch LCD screen</p>
+							</div>
+							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-center" src="./img/allcard.webp" width="720" height="300" alt="" loading="lazy"></div>
+						</li>
+						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
+							<div>
+								<h3 class="text-title font-bold tracking-[-.07em]">Recipes</h3>
+								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://recipes.likens.dev">recipes.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
+								<p class="text-soft">Collection of family favorite recipes, stripped down for ease of use. New recipes are added through a Git pipeline, with no hosting or CMS cost.</p>
+								<p class="text-mute">Gatsby, React, GraphQL, Netlify CMS, Sass, BEM</p>
+							</div>
+							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-[50%_40%]" src="./img/recipes.webp" width="800" height="553" alt="" loading="lazy"></div>
+						</li>
+						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
+							<div>
+								<h3 class="text-title font-bold tracking-[-.07em]">Let’s Go Clarybeara</h3>
+								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://letsgoclarybeara.likens.dev">letsgoclarybeara.likens.dev<!-- @arrow --></a></p>
+							</div>
+							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
+								<p class="text-soft">Capybara feast game, built first in 2D and then ported to 3D with the same controls and game feel. Coins, hats and pets carry over between both versions.</p>
+								<p class="text-mute">Three.js, JavaScript, Canvas, Web Audio, Vite</p>
+							</div>
+							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-center" src="./img/clarybeara.webp" width="800" height="559" alt="" loading="lazy"></div>
+						</li>
+					</ul>
+				</section>
 
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'Incident Command Augmented Reality (ICAR)' Prototype Application</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Prototype" href="https://icar.likens.dev" target="_blank">
-									<span>icar.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
+				<section class="px-gutter pb-[clamp(3.5rem,7.7vw,6.875rem)] pt-section">
+					<!-- @title Client work -->
+					<p class="mt-8 text-headline font-bold tracking-tightest">440+ localized websites</p>
+					<p class="mt-6 max-w-[48rem] text-[clamp(1.125rem,1rem+.55vw,1.5rem)] tracking-[-.035em] text-soft">Built with HTML5, CSS Grid and Flexbox, LESS, BEM, JavaScript, JSON, XSLT, XML and ASP.NET WebForms</p>
+					<ul class="grid gap-7 pb-16 pt-10">
+						<li class="grid gap-x-16 gap-y-2.5 md:grid-cols-2">
+							<div>
+								<h3 class="text-2xl font-bold leading-tight tracking-[-.05em]">Lennox HVAC dealers</h3>
+								<p class="text-soft">Over 250 sites, with layout and theme builders</p>
+								<p class="text-mute">Custom site block builder, <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> A/AA, jQuery</p>
 							</div>
-							<ul class="portfolio__item-list">
-								<li>Created a dynamic and interactive prototype using research and ideas uncovered during a class project</li>
-								<li>Implented ideas, designs, and experiences from past and future research efforts</li>
-								<li>Built over the course of about two months</li>
-								<li>Presented prototype to potential users for feedback and ideas</li>
-								<li>Created multiple artifacts, reports, and presentations for class and sponsor</li>
-								<li>Focused on what incident commanders needed during times of emergency to increase situational awareness</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>React, Vite</li>
-									<li>CesiumJS</li>
-									<li>CSS3</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-								</ul>
+							<!-- @slashes 250 -->
+						</li>
+						<li class="grid gap-x-16 gap-y-2.5 md:grid-cols-2">
+							<div>
+								<h3 class="text-2xl font-bold leading-tight tracking-[-.05em]">Pella Windows &amp; Doors</h3>
+								<p class="text-soft">Over 100 sites, each with its own catalog and gallery</p>
+								<p class="text-mute"><abbr title="Web Content Accessibility Guidelines">WCAG</abbr> A/AA, ES6</p>
 							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'US Gun Violence, 2014-2017' 3D Visualization</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Visualization" href="https://gva.likens.dev" target="_blank">
-									<span>gva.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
+							<!-- @slashes 100 -->
+						</li>
+						<li class="grid gap-x-16 gap-y-2.5 md:grid-cols-2">
+							<div>
+								<h3 class="text-2xl font-bold leading-tight tracking-[-.05em]">Service Experts</h3>
+								<p class="text-soft">Over 90 sites, tied to one dealer locator</p>
+								<p class="text-mute">Custom site block builder, <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> A/AA, ES6</p>
 							</div>
-							<ul class="portfolio__item-list">
-								<li>Created a 3D visualization summarizing about 220,000 gun violence incidents</li>
-								<li>Chose 3D to provide viewer with another level of detail not normally provided in visualizations</li>
-								<li>Created a Python web scraper that converted Gun Violence Archive's data into a standardized format</li>
-								<li>Built over the course of two months</li>
-								<li>Discovered some interesting insights regarding our dataset given its sensitive topic</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Python</li>
-									<li>Vite</li>
-									<li>CesiumJS</li>
-									<li>Mapbox</li>
-									<li>Highcharts</li>
-									<li>Typescript</li>
-									<li>Tailwind</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-								</ul>
+							<!-- @slashes 90 -->
+						</li>
+					</ul>
+					<ul class="grid gap-x-16 gap-y-10 md:grid-cols-3">
+						<li class="grid content-start gap-4">
+							<div class="slash-window mx-7 h-[clamp(11.875rem,16vw,14.375rem)]"><img class="object-top" src="./img/1stsource.webp" width="800" height="565" alt="1st Source Bank home page" loading="lazy"></div>
+							<div>
+								<h3 class="text-2xl font-bold leading-tight tracking-[-.05em]">1st Source Bank</h3>
+								<p class="text-soft">Mobile-first update to design and code</p>
+								<p class="text-mute"><abbr title="Web Content Accessibility Guidelines">WCAG</abbr> AAA, ES6</p>
 							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'London Cholera Outbreak' 2D Visualization</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Visualization" href="https://cholera.likens.dev" target="_blank">
-									<span>cholera.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
+						</li>
+						<li class="grid content-start gap-4">
+							<div class="slash-window mx-7 h-[clamp(11.875rem,16vw,14.375rem)]"><img class="object-top" src="./img/serviceexperts.webp" width="800" height="506" alt="Service Experts home page" loading="lazy"></div>
+							<div>
+								<h3 class="text-2xl font-bold leading-tight tracking-[-.05em]">Service Experts</h3>
+								<p class="text-soft">Corporate site with an in-depth dealer locator</p>
+								<p class="text-mute">Review, coupon and product integrations</p>
 							</div>
-							<ul class="portfolio__item-list">
-								<li>Created a dynamic and interactive visualization based off the London Cholera Outbreak in 1854</li>
-								<li>Worked within constraints and plugins for D3.js</li>
-								<li>Small and lean visualization with lots of interactivity and controls for understanding the effects of the outbreak</li>
-								<li>Applied proper color theory and accessibility practices to reach a wider population of users</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Vite</li>
-									<li>D3.js</li>
-									<li>Tailwind</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-								</ul>
+						</li>
+						<li class="grid content-start gap-4">
+							<div class="slash-window mx-7 h-[clamp(11.875rem,16vw,14.375rem)]"><img class="object-top" src="./img/marketsnare.webp" width="800" height="598" alt="MarketSnare home page" loading="lazy"></div>
+							<div>
+								<h3 class="text-2xl font-bold leading-tight tracking-[-.05em]">MarketSnare 2.0</h3>
+								<p class="text-soft">Site refresh with new services and a <abbr title="customer relationship management system">CRM</abbr></p>
+								<p class="text-mute">jQuery, ES6</p>
 							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'HAZViewer' Prototype Application</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Prototype" href="https://hazviewer.likens.dev" target="_blank">
-									<span>hazviewer.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
-							</div>
-							<ul class="portfolio__item-list">
-								<li>Created digital representation to complement a physical prototype for an augmented reality experience</li>
-								<li>Helped users understand the product flow and give feedback during evaluations</li>
-								<li>Built over the course of a week</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Javascript</li>
-									<li>CSS3</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>'AllCard' Prototype Application</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Prototype" href="https://allcard.likens.dev" target="_blank">
-									<span>allcard.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
-							</div>
-							<ul class="portfolio__item-list">
-								<li>Created digital interface to complement a physical prototype</li>
-								<li>All development was tested on a small 3.5" LCD screen, similar size to playing/payment cards</li>
-								<li>Helped users prototype a "digital card" idea and give feedback during evaluations</li>
-								<li>Built over the course of a weekend</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>3.5" LCD Screen</li>
-									<li>Javascript</li>
-									<li>CSS3</li>
-									<li>GitHub</li>
-									<li>Netlify</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>Personal Weather App</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Web App" href="https://weather.likens.dev" target="_blank">
-									<span>weather.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
-							</div>
-							<ul class="portfolio__item-list">
-								<li>Location-based, weather app using the free OpenWeather API</li>
-								<li>Shows bare and minimal data for a single location</li>
-								<li>Features to be added: location search, radar using open source mapping tech</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>React, ES6</li>
-									<li>CSS3, Styled Components, BEM</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>Personal Recipe App</span></h2>
-						<div class="portfolio__description">
-							<div class="portfolio__item-visit">
-								<a class="portfolio__link" title="Visit Web App" href="https://recipes.likens.dev" target="_blank">
-									<span>recipes.likens.dev<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
-								</a>
-							</div>
-							<ul class="portfolio__item-list">
-								<li>Collection of family favorite recipes, stripped down for ease of use</li>
-								<li>Zero cost for hosting/CMS, add recipes using Git pipeline</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Gatsby, Netlify CMS, React, GraphQL</li>
-									<li>CSS3, Sass, BEM</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>1st Source Bank</span></h2>
-						<div class="portfolio__description">
-							<ul class="portfolio__item-list">
-								<li>Updated design and code to mobile first, utilizing responsive design, speed, semantics, and optimization</li>
-								<li>Integrated ADA and WCAG AAA compliance while maintaining brand specifics, to keep with legal compliance</li>
-								<li>Researched various a11y implementations and design ideas</li>
-								<li>Interfaced with a third party proxy for large portion of their content</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>HTML5, WCAG AAA Compliance, a11y</li>
-									<li>CSS3, CSS Grid and Flexbox Layout, LESS, BEM</li>
-									<li>Javascript, ES6, JSON</li>
-									<li>XSLT, ASP.NET, XML, WebForms</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>Pella Windows & Doors MarketSnare Program</span></h2>
-						<div class="portfolio__description">
-							<ul class="portfolio__item-list">
-								<li>Over 100 individual localized websites</li>
-								<li>Customized product catalog and gallery fit to their exact needs</li>
-								<li>Built to mobile-first specifications for best practices and optimizations</li>
-								<li>Implemented lazy-loading to push for speed grades of 90% or higher</li>
-								<li>Integrated ADA and WCAG compliance while maintaining brand specifics</li>
-								<li>Responsive, optimized, and cross-browser compatible to Internet Explorer 11</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>HTML5, WCAG AAA Compliance, a11y</li>
-									<li>CSS3, CSS Grid and Flexbox Layout, LESS, BEM</li>
-									<li>Javascript, ES6, JSON</li>
-									<li>XSLT, ASP.NET, XML, WebForms</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>Service Experts HVAC & Plumbing Dealers MarketSnare Program</span></h2>
-						<div class="portfolio__description">
-							<ul class="portfolio__item-list">
-								<li>Over 90 individual localized websites</li>
-								<li>Mutiple third party integrations, from reviews to coupons to product informaton</li>
-								<li>In-depth dealer locator on corporate website that integrates with all local websites</li>
-								<li>Cross-browser compatible to Internet Explorer 10</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Custom-built site block builder</li>
-									<li>HTML5, WCAG AAA Compliance, a11y</li>
-									<li>CSS3, CSS Grid and Flexbox Layout, LESS, BEM</li>
-									<li>Javascript, ES6, JSON</li>
-									<li>XSLT, ASP.NET, XML, WebForms</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>MarketSnare 2.0 Website Marketing Push and Refresh</span></h2>
-						<div class="portfolio__description">
-							<ul class="portfolio__item-list">
-								<li>Reworked website to include new services, such as call tracking and review management</li>
-								<li>Integrated with a third party CRM to follow up on leads and sales</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>HTML5</li>
-									<li>CSS3, CSS Grid and Flexbox Layout, LESS, BEM</li>
-									<li>jQuery, Javascript, ES6, JSON</li>
-									<li>XSLT, ASP.NET, XML, WebForms</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-					<section class="portfolio__item">
-						<h2 class="portfolio__item-title"><span>Lennox HVAC Dealers MarketSnare Program</span></h2>
-						<div class="portfolio__description">
-							<ul class="portfolio__item-list">
-								<li>Over 250 individual localized websites</li>
-								<li>In-depth design, layout, and theme builders to satisfy most, if not all, client requests</li>
-								<li>Responsive, optimized, and cross-browser compatible to Internet Explorer 10</li>
-							</ul>
-							<div class="portfolio__list">
-								<h3 class="portfolio__item-sub">Stack:</h3>
-								<ul class="portfolio__item-list">
-									<li>Custom-built site block builder</li>
-									<li>HTML5</li>
-									<li>CSS3, CSS Grid and Flexbox Layout, LESS, BEM</li>
-									<li>jQuery, ES5, JSON</li>
-									<li>XSLT, ASP.NET, XML, WebForms</li>
-								</ul>
-							</div>
-						</div>
-					</section>
-
-				</div>
+						</li>
+					</ul>
+				</section>
 			</main>
+			<!-- @footer portfolio -->
 		</div>
+		<script type="module" src="/src/main.ts"></script>
 	</body>
 </html>
