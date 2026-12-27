@@ -23,7 +23,9 @@
 				<section class="pt-10" aria-label="Featured projects">
 					<div class="rack" data-rack>
 						<a class="pane" href="#icar"><img class="object-[50%_30%]" src="./img/icar.webp" srcset="./img/icar.webp 800w, ./img/icar-large.webp 1600w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="594" alt=""><span class="pane-label"><span>ICAR</span></span></a>
+						<a class="pane" href="#sandtable"><img class="object-[50%_40%]" src="./img/sandtable.webp" srcset="./img/sandtable.webp 800w, ./img/sandtable-large.webp 1600w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="595" alt=""><span class="pane-label"><span>Sandtable</span></span></a>
 						<a class="pane" href="#gva"><img class="object-[50%_40%]" src="./img/gva.webp" srcset="./img/gva.webp 800w, ./img/gva-large.webp 1600w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="594" alt=""><span class="pane-label"><span>US Gun Violence</span></span></a>
+						<a class="pane" href="#killhouse"><img class="object-center" src="./img/killhouse.webp" srcset="./img/killhouse.webp 800w, ./img/killhouse-large.webp 1600w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="584" alt=""><span class="pane-label"><span>Killhouse</span></span></a>
 						<a class="pane" href="#typeracer"><img class="object-bottom" src="./img/typeracer.webp" srcset="./img/typeracer.webp 800w, ./img/typeracer-large.webp 1053w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="602" alt=""><span class="pane-label"><span>Type Racer</span></span></a>
 						<a class="pane" href="#hazviewer"><img class="object-center" src="./img/hazviewer.webp" srcset="./img/hazviewer.webp 800w, ./img/hazviewer-large.webp 1214w" sizes="(min-width: 768px) max(66vw, 820px), 100vw" width="800" height="540" alt=""><span class="pane-label"><span>HAZViewer</span></span></a>
 					</div>
@@ -39,6 +41,17 @@
 								<p class="text-mute">React, Vite, CesiumJS</p>
 							</div>
 						</section>
+						<section id="sandtable" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
+							<div>
+								<h2 class="text-title font-bold tracking-[-.07em]">Sandtable</h2>
+								<p class="mt-4"><a class="fill-link arrow-link" href="https://sandtable.likens.dev"><span>sandtable.likens.dev<!-- @arrow --></span></a></p>
+							</div>
+							<div class="grid max-w-measure content-start gap-4">
+								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">Animated mission briefings on maps of real places, each in the style of a different game</p>
+								<p class="text-soft">There are more than 80 briefings to search by game, place or year. The maps use real terrain, water and roads, and the missions are invented.</p>
+								<p class="text-mute">Vue, CesiumJS, D3.js, GSAP, Vite</p>
+							</div>
+						</section>
 						<section id="gva" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
 							<div>
 								<h2 class="text-title font-bold tracking-[-.07em]">US Gun Violence, <span class="whitespace-nowrap">2014–2017</span></h2>
@@ -48,6 +61,17 @@
 								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">3D visualization summarizing about 220,000 gun violence incidents</p>
 								<p class="text-soft">Created a Python web scraper to convert Gun Violence Archive’s data into a standardized format. Chose 3D to provide another level of detail not normally found in visualizations. Built over two months.</p>
 								<p class="text-mute">Python, TypeScript, CesiumJS, Mapbox, Highcharts, Tailwind</p>
+							</div>
+						</section>
+						<section id="killhouse" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
+							<div>
+								<h2 class="text-title font-bold tracking-[-.07em]">Killhouse</h2>
+								<p class="mt-4"><a class="fill-link arrow-link" href="https://killhouse.likens.dev"><span>killhouse.likens.dev<!-- @arrow --></span></a></p>
+							</div>
+							<div class="grid max-w-measure content-start gap-4">
+								<p class="text-[clamp(1.25rem,1.1rem+.6vw,1.625rem)] font-bold tracking-[-.035em]">The same short first-person shooter scene in more than 40 interfaces, each modeled on a game from 1973 to 2026</p>
+								<p class="text-soft">Jump to any moment to compare how each one shows low health, a reload or a locked door. It plays by itself, or you can take over with a mouse and keyboard.</p>
+								<p class="text-mute">Vue, Three.js, Vite</p>
 							</div>
 						</section>
 						<section id="typeracer" class="grid content-start gap-x-16 gap-y-8 md:grid-cols-2" data-closed>
@@ -78,28 +102,6 @@
 				<section class="px-gutter pt-section">
 					<!-- @title More prototypes -->
 					<ul class="pt-5">
-						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
-							<div>
-								<h3 class="text-title font-bold tracking-[-.07em]">Sandtable</h3>
-								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://sandtable.likens.dev"><span>sandtable.likens.dev<!-- @arrow --></span></a></p>
-							</div>
-							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
-								<p class="text-soft">Animated mission briefings on maps of real places, each in the style of a different game. There are more than 80, and you can search them by game, place or year.</p>
-								<p class="text-mute">Vue, CesiumJS, D3.js, GSAP, Vite</p>
-							</div>
-							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-center" src="./img/sandtable.webp" width="800" height="533" alt="" loading="lazy"></div>
-						</li>
-						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
-							<div>
-								<h3 class="text-title font-bold tracking-[-.07em]">Killhouse</h3>
-								<p class="mt-1"><a class="fill-link arrow-link text-lg md:text-[1.375rem]" href="https://killhouse.likens.dev"><span>killhouse.likens.dev<!-- @arrow --></span></a></p>
-							</div>
-							<div class="col-span-2 grid max-w-measure gap-2 md:col-span-1">
-								<p class="text-soft">The same short first-person shooter scene in more than 40 interfaces, each modeled on a game from 1973 to 2026. Compare how they show low health, a reload or a locked door, or take over and play.</p>
-								<p class="text-mute">Vue, Three.js, Vite</p>
-							</div>
-							<div class="slash-window col-start-2 row-start-1 mr-2 h-[4.5rem] w-16 self-start justify-self-end md:col-start-3 md:mr-4 md:h-32 md:w-[9rem] md:self-center lg:w-[11.25rem]"><img class="object-center" src="./img/killhouse.webp" width="800" height="459" alt="" loading="lazy"></div>
-						</li>
 						<li class="fill-area grid grid-cols-[minmax(0,1fr)_5.25rem] items-center gap-x-4 gap-y-3 py-5 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_11.25rem] md:gap-x-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)_17.5rem]">
 							<div>
 								<h3 class="text-title font-bold tracking-[-.07em]">London Cholera</h3>
