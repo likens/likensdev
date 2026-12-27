@@ -42,73 +42,229 @@ html {
 body {
 	background: var(--background-color);
 	color: var(--text-color);
-	font-size: calc(16px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier))); 
+	font-size: calc(1rem + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
 	line-height: 1.25;
 	margin: 0;
 	padding: 0;
 	min-height: 100vh;
 }
+abbr[title] {
+	text-decoration: none;
+}
+/* Links fill from the left on hover. The fill and the focus outline are as tall as the text,
+   while the link itself stays at least 44px tall for touch. Colors flip inside .inverse. */
 a {
 	color: var(--text-color);
 	font-weight: 700;
 	text-decoration: none;
-	position: relative;
-    @apply transition-colors
 }
-a:before {
-	content: '';
-	width: 0;
-	height: 100%;
-	background: var(--text-color);
-	position: absolute;
-	bottom: 0;
-	z-index: -1;
-    transform: translateX(-3px);
-    @apply transition-all
+@media screen {
+	.fill-link > span {
+		background: linear-gradient(var(--text-color), var(--text-color)) 0 0 / 0 100% no-repeat;
+		line-height: 1.25;
+		padding: 0 .25rem;
+		transition: background-size .15s, color .15s;
+	}
+	.fill-link:hover > span,
+	.fill-area:hover .fill-link > span {
+		background-size: 100% 100%;
+		color: var(--background-color);
+	}
+	.fill-link:focus-visible {
+		outline: none;
+	}
+	.fill-link:focus-visible > span {
+		outline: 3px solid var(--text-color);
+		outline-offset: 2px;
+	}
 }
-a:hover {
-	color: var(--background-color);
+:focus-visible {
+	outline: 3px solid var(--text-color);
+	outline-offset: 4px;
 }
-a:hover:before {
-	width: calc(100% + 6px);
+.inverse {
+	--background-color: rgb(255,255,255);
+	--text-color: rgb(0,0,0);
+	background: var(--background-color);
+	color: var(--text-color);
 }
 .master {
-    animation: fade .5s;
+	animation: fade .5s;
 }
-.logo-caleb {
-	font-size: calc(34px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
-}
-.logo-likens {
-	font-size: calc(40px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier))); 
-}
-.description {
-	font-size: calc(30px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier))); 
-}
-.external-link {
-    font-size: calc(24px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
-} 
 .resume-name {
-	font-size: calc(30px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
+	font-size: calc(1.875rem + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
 }
 .resume-title {
-	font-size: calc(28px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
+	font-size: calc(1.75rem + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
 }
 .resume-location {
-	font-size: calc(27px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
+	font-size: calc(1.6875rem + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
 }
 .resume-section-title {
-	font-size: calc(24px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
+	font-size: calc(1.5rem + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
 }
 .resume-job-title {
-	font-size: calc(20px + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
+	font-size: calc(1.25rem + 4 * ((100vw - var(--minScreenWidth)) / var(--maxMultiplier)));
 }
 
+@layer components {
+	.fill-link {
+		@apply inline-flex items-center;
+	}
+	.fill-link > span:has(svg) {
+		@apply inline-flex items-center gap-1 print:hidden;
+	}
+	.nav-link {
+		@apply min-h-11 min-w-11 justify-center;
+	}
+	.arrow-link {
+		@apply -ml-1 min-h-11 text-[1.5rem] tracking-[-.05em];
+	}
+	.skip-link {
+		@apply absolute left-4 top-2 z-50 -translate-y-24 bg-white px-4 py-3 text-lg text-black focus:translate-y-0 print:hidden;
+	}
+	.section-title {
+		@apply flex items-center gap-5 text-section font-bold tracking-[-.06em];
+	}
+	.section-title::after {
+		@apply h-1 flex-1 content-[''];
+		background: linear-gradient(to right, var(--text-color), var(--background-color));
+	}
+
+	/* A slash-shaped window onto an image. The image leans back so it stays upright. */
+	.slash-window {
+		@apply relative block -skew-x-slash overflow-hidden bg-neutral-800;
+	}
+	.slash-window img {
+		@apply absolute left-1/2 top-0 h-full w-[calc(100%+60px)] max-w-none -translate-x-1/2 skew-x-slash object-cover grayscale transition-[filter] duration-500;
+	}
+	.slash-window:hover img,
+	.fill-area:hover .slash-window img,
+	.fill-area:focus-within .slash-window img {
+		@apply grayscale-0;
+	}
+
+	/* The address link covers its whole row or card */
+	.fill-area {
+		@apply relative;
+	}
+	.fill-area .arrow-link::after {
+		@apply absolute inset-0 z-10 content-[''];
+	}
+
+	/* Featured projects. Without JavaScript the windows are links to each project. */
+	.rack {
+		@apply mx-4 flex h-[37.5rem] flex-col gap-2.5 md:ml-[4.375rem] md:mr-[4.875rem] md:h-[36.25rem] md:flex-row md:gap-3.5;
+	}
+	.pane {
+		@apply relative block min-h-0 min-w-0 flex-[1_1_0] overflow-hidden bg-neutral-800 [clip-path:polygon(18px_0,100%_0,calc(100%-18px)_100%,0_100%)] md:-skew-x-slash md:[clip-path:none];
+		transition: flex-grow .45s cubic-bezier(.2,.8,.2,1);
+	}
+	.pane img {
+		@apply absolute inset-y-0 left-1/2 h-full w-full max-w-none -translate-x-1/2 object-cover transition-[filter] duration-500 md:w-[max(66vw,820px)] md:skew-x-slash;
+	}
+	.pane-label {
+		@apply absolute bottom-3 left-7 z-10 bg-black px-2 py-1 text-2xl font-bold leading-none tracking-[-.05em] text-white md:bottom-auto md:left-1/2 md:top-1/2 md:w-[32.5rem] md:bg-transparent md:p-0 md:text-[2rem] md:[transform:translate(-50%,-50%)_skewX(13.5deg)_rotate(-76.5deg)];
+	}
+	.pane-label span {
+		@apply md:inline-block md:bg-black md:px-2.5 md:py-1.5;
+	}
+	.pane:focus-visible {
+		@apply z-10 outline-offset-[-8px] md:outline-offset-4;
+	}
+	.js .pane[aria-selected='true'] {
+		flex-grow: 6.4;
+	}
+	.js .pane[aria-selected='false'] img {
+		filter: grayscale(1) brightness(.5);
+	}
+	.js .pane[aria-selected='true'] .pane-label {
+		@apply md:opacity-0;
+	}
+	.projects {
+		@apply grid gap-16 px-gutter pt-11;
+	}
+	/* Every project shares one grid cell, so the page doesn't jump when they swap */
+	.js .projects > * {
+		grid-area: 1 / 1;
+	}
+	.js .projects > [data-closed] {
+		visibility: hidden;
+	}
+
+	/* Home */
+	.home {
+		@apply relative isolate min-h-screen overflow-hidden bg-black font-bold text-white;
+	}
+	.home-slashes {
+		@apply absolute inset-0 flex -skew-x-slash justify-center gap-[clamp(30px,5vw,84px)];
+	}
+	.home-slashes span {
+		@apply w-[clamp(44px,8.5vw,150px)] bg-white;
+		animation: slide .7s cubic-bezier(.2,.8,.2,1) both;
+	}
+	.home-slashes span + span {
+		--from: 100%;
+		animation-delay: .08s;
+	}
+	/* Difference blending turns the name black where it crosses a white slash */
+	.home-text {
+		@apply relative grid min-h-screen grid-cols-[minmax(0,1fr)] grid-rows-[1fr_auto_1fr] gap-[min(1.5rem,3vh)] px-gutter py-[clamp(1.125rem,min(4vw,5vh),3.5rem)] text-[clamp(1.375rem,min(1rem+1.4vw,4vh),2.875rem)] leading-[1.1] tracking-[-.06em] mix-blend-difference;
+	}
+	.home-name {
+		@apply flex flex-wrap items-end justify-center justify-self-center text-[min(max(8.5vw,2.6rem),11.5vw,17vh,10rem)] leading-[.95] tracking-tightest;
+	}
+	.home-name span + span {
+		@apply text-[1.25em] leading-[.93];
+	}
+	@media (max-height: 640px) {
+		.home-text {
+			@apply grid-rows-[auto_1fr_auto] text-[max(1rem,min(4vh,5vw))];
+		}
+		.home-name {
+			@apply self-center;
+		}
+	}
+	@media (max-height: 640px) and (min-width: 640px) {
+		.home-links {
+			@apply grid-flow-col grid-rows-[repeat(3,auto)] gap-x-4;
+		}
+	}
+	/* A narrow window with a mouse is usually a zoomed-in desktop, so stack the name to let it grow */
+	@media (max-width: 760px) and (hover: hover) and (pointer: fine) {
+		.home-name {
+			@apply flex-col items-start justify-self-start text-[17vw];
+		}
+	}
+	@media (forced-colors: active) {
+		.home-slashes {
+			@apply hidden;
+		}
+		.home-text {
+			@apply mix-blend-normal;
+		}
+	}
+}
+
+@keyframes slide {
+	from {
+		transform: translateY(var(--from, -100%));
+	}
+}
 @keyframes fade {
 	from {
 		opacity:0
 	}
 	to {
 		opacity:1
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation: none !important;
+		transition: none !important;
 	}
 }
 @media print {
