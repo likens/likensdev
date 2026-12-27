@@ -193,9 +193,8 @@ a {
 	.home-text {
 		@apply relative grid min-h-screen grid-cols-[minmax(0,1fr)] grid-rows-[1fr_auto_1fr] gap-[min(1.5rem,3vh)] px-gutter py-[clamp(1.125rem,min(4vw,5vh),3.5rem)] text-[clamp(1.375rem,min(1rem+1.4vw,4vh),2.875rem)] leading-[1.1] tracking-[-.06em] mix-blend-difference;
 	}
-	/* Slightly wider than the text column. It only wraps if the reader's own settings make it wider. */
 	.home-name {
-		@apply -mx-[2.5vw] flex flex-wrap items-end justify-center justify-self-center text-[min(13vw,26vh,240px)] leading-[.95] tracking-tightest;
+		@apply flex flex-wrap items-end justify-center justify-self-center text-[min(max(8.5vw,2.6rem),11.5vw,17vh,10rem)] leading-[.95] tracking-tightest;
 	}
 	.home-name span + span {
 		@apply text-[1.25em] leading-[.93];
@@ -213,15 +212,10 @@ a {
 			@apply grid-flow-col grid-rows-[repeat(3,auto)] gap-x-4;
 		}
 	}
-	@media (max-height: 480px) and (min-width: 640px) {
-		.home-name {
-			@apply text-[min(13vw,19vh)];
-		}
-	}
 	/* A narrow window with a mouse is usually a zoomed-in desktop, so stack the name to let it grow */
 	@media (max-width: 760px) and (hover: hover) and (pointer: fine) {
 		.home-name {
-			@apply mx-0 flex-col items-start justify-self-start text-[20.5vw];
+			@apply flex-col items-start justify-self-start text-[17vw];
 		}
 	}
 	@media (forced-colors: active) {
