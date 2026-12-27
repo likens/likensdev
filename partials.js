@@ -18,16 +18,24 @@ const navLinks = (current) =>
 const arrow = () =>
   '<svg class="h-[1.1em] w-[1.1em] flex-none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>';
 
-const header = (current) => `
+// The logo links home and the current page follows it: calebLIKENS // Portfolio.
+// The resume's main heading is the name in the resume itself, so its page name isn't one.
+const header = (current) => {
+  const tag = current === 'resume' ? 'p' : 'h1';
+  return `
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3 px-gutter pt-10 print:hidden">
-  <a class="inline-flex min-h-11 items-end text-[2rem] leading-none tracking-tightest" href="/"><span>caleb</span> <span class="text-[1.25em] leading-[.95]">LIKENS</span></a>
+  <div class="flex flex-wrap items-baseline gap-x-2.5 text-[clamp(1.5rem,1rem+2.4vw,2rem)] font-bold leading-none tracking-tightest">
+    <a class="inline-flex min-h-11 items-baseline" href="/"><span>caleb</span> <span class="text-[1.25em] leading-[.95]">LIKENS</span></a>
+    <${tag} class="capitalize"><span aria-hidden="true">// </span>${current}</${tag}>
+  </div>
   <nav aria-label="Main">
     <ul class="-mx-1 flex flex-wrap gap-x-[clamp(.125rem,1.95vw,1.75rem)] text-[1.375rem] tracking-[-.06em]">
 ${navLinks(current)}
     </ul>
   </nav>
 </header>`;
+};
 
 const footer = (current) => `
 <footer class="flex flex-wrap items-center justify-between gap-6 px-gutter pb-16 pt-14 text-[1.375rem] tracking-[-.06em] print:hidden">
