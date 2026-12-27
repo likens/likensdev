@@ -30,9 +30,9 @@ export default {
         section: ['clamp(1.75rem, 1.6rem + .6vw, 2.125rem)', '1.1'],
         lead: ['clamp(1.5rem, 1.25rem + .85vw, 2rem)', '1.4'],
         statement: ['clamp(1.6875rem, 1.4rem + 1.25vw, 2.5rem)', '1.2'],
-        title: ['clamp(1.875rem, 1.2rem + 3vw, 3.75rem)', '1'],
-        headline: ['clamp(2.375rem, 1.3rem + 5vw, 5.75rem)', '1'],
-        display: ['clamp(2.75rem, 1.6rem + 5.2vw, 6.25rem)', '.95'],
+        title: ['clamp(1.625rem, 1.2rem + 1.7vw, 2.75rem)', '1.05'],
+        headline: ['clamp(1.875rem, 1.3rem + 2.3vw, 3.5rem)', '1.05'],
+        display: ['clamp(2.25rem, 1.6rem + 2.6vw, 4.25rem)', '1'],
       },
       spacing: {
         gutter: 'clamp(1rem, 5vw, 4.5rem)',
