@@ -12,7 +12,7 @@ const pages = [
 const navLinks = (current) =>
   pages
     .filter(([name]) => name !== current)
-    .map(([name, href]) => `<li><a class="fill-link nav-link" href="${href}">${name}</a></li>`)
+    .map(([name, href]) => `<li><a class="fill-link nav-link" href="${href}"><span>${name}</span></a></li>`)
     .join('\n');
 
 const arrow = () =>
@@ -39,7 +39,7 @@ ${navLinks(current)}
 
 const footer = (current) => `
 <footer class="flex flex-wrap items-center justify-between gap-6 px-gutter pb-16 pt-14 text-[1.375rem] tracking-[-.06em] print:hidden">
-  <a class="fill-link nav-link -mx-1" href="/">caleb LIKENS</a>
+  <a class="fill-link nav-link -mx-1" href="/"><span>caleb LIKENS</span></a>
   <nav aria-label="Footer">
     <ul class="-mx-1 flex flex-wrap gap-x-[clamp(.125rem,1.95vw,1.75rem)]">
 ${navLinks(current)}

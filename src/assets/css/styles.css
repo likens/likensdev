@@ -51,21 +51,32 @@ body {
 abbr[title] {
 	text-decoration: none;
 }
-/* Links fill from the left on hover. The fill is as tall as the text, while the link itself
-   stays at least 44px tall for touch. Colors flip inside .inverse. */
+/* Links fill from the left on hover. The fill and the focus outline are as tall as the text,
+   while the link itself stays at least 44px tall for touch. Colors flip inside .inverse. */
 a {
 	color: var(--text-color);
 	font-weight: 700;
 	text-decoration: none;
 }
-.fill-link {
-	background: linear-gradient(var(--text-color), var(--text-color)) 0 50% / 0 1.25em no-repeat;
-	transition: background-size .15s, color .15s;
-}
-.fill-link:hover,
-.fill-area:hover .fill-link {
-	background-size: 100% 1.25em;
-	color: var(--background-color);
+@media screen {
+	.fill-link > span {
+		background: linear-gradient(var(--text-color), var(--text-color)) 0 0 / 0 100% no-repeat;
+		line-height: 1.25;
+		padding: 0 .25rem;
+		transition: background-size .15s, color .15s;
+	}
+	.fill-link:hover > span,
+	.fill-area:hover .fill-link > span {
+		background-size: 100% 100%;
+		color: var(--background-color);
+	}
+	.fill-link:focus-visible {
+		outline: none;
+	}
+	.fill-link:focus-visible > span {
+		outline: 3px solid var(--text-color);
+		outline-offset: 2px;
+	}
 }
 :focus-visible {
 	outline: 3px solid var(--text-color);
@@ -97,11 +108,17 @@ a {
 }
 
 @layer components {
+	.fill-link {
+		@apply inline-flex items-center;
+	}
+	.fill-link > span:has(svg) {
+		@apply inline-flex items-center gap-1 print:hidden;
+	}
 	.nav-link {
-		@apply inline-flex min-h-11 min-w-11 items-center justify-center px-1;
+		@apply min-h-11 min-w-11 justify-center;
 	}
 	.arrow-link {
-		@apply -ml-1 inline-flex min-h-11 items-center gap-1 px-1 text-[1.5rem] leading-tight tracking-[-.05em];
+		@apply -ml-1 min-h-11 text-[1.5rem] tracking-[-.05em];
 	}
 	.skip-link {
 		@apply absolute left-4 top-2 z-50 -translate-y-24 bg-white px-4 py-3 text-lg text-black focus:translate-y-0 print:hidden;
