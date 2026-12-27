@@ -51,19 +51,20 @@ body {
 abbr[title] {
 	text-decoration: none;
 }
-/* Links fill from the left on hover. Colors flip inside .inverse. */
+/* Links fill from the left on hover. The fill is as tall as the text, while the link itself
+   stays at least 44px tall for touch. Colors flip inside .inverse. */
 a {
 	color: var(--text-color);
 	font-weight: 700;
 	text-decoration: none;
 }
 .fill-link {
-	background: linear-gradient(var(--text-color), var(--text-color)) 0 0 / 0 100% no-repeat;
+	background: linear-gradient(var(--text-color), var(--text-color)) 0 50% / 0 1.25em no-repeat;
 	transition: background-size .15s, color .15s;
 }
 .fill-link:hover,
 .fill-area:hover .fill-link {
-	background-size: 100% 100%;
+	background-size: 100% 1.25em;
 	color: var(--background-color);
 }
 :focus-visible {
