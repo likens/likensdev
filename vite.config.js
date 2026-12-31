@@ -12,6 +12,7 @@ export default defineConfig({
         about: resolve(__dirname, 'about.html'),
         resume: resolve(__dirname, 'resume.html'),
         portfolio: resolve(__dirname, 'portfolio.html'),
+        notFound: resolve(__dirname, '404.html'),
       },
     },
   },
