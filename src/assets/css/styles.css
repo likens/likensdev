@@ -220,12 +220,18 @@ a {
 	.not-found-code {
 		@apply self-center justify-self-center text-[min(38vw,46vh,34rem)] leading-[.8] tracking-tightest;
 	}
-	@media (max-height: 640px) {
+	/* Shorter windows, like a laptop with the bookmarks bar showing: equal top and bottom rows would need a scrollbar */
+	@media (max-height: 800px) {
 		.home-text {
-			@apply grid-rows-[auto_1fr_auto] text-[max(1rem,min(4vh,5vw))];
+			@apply grid-rows-[auto_1fr_auto];
 		}
 		.home-name {
 			@apply self-center;
+		}
+	}
+	@media (max-height: 640px) {
+		.home-text {
+			@apply text-[max(1rem,min(4vh,5vw))];
 		}
 	}
 	@media (max-height: 640px) and (min-width: 640px) {
