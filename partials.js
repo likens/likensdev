@@ -54,7 +54,27 @@ const title = (text) =>
 const slashes = (count) =>
   `<p class="min-w-0 text-[1.625rem] font-bold leading-[.95] tracking-[.02em]" aria-hidden="true">${'/&#8203;'.repeat(Number(count))}</p>`;
 
-const partials = { arrow, header, footer, title, slashes };
+// Tags for link previews. The description comes from the page itself.
+// Each page has its own 1200 x 630 image in public/img/share.
+const share = (name, html) => {
+  const url = `https://likens.dev/${name === 'home' ? '' : name}`;
+  const image = `https://likens.dev/img/share/${name}.png`;
+  const [, description] = html.match(/<meta name="description" content="([^"]+)">/);
+  const [, title] = html.match(/<title>([^<]+)<\/title>/);
+  return `<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Caleb Likens">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${name === 'home' ? 'calebLIKENS' : name} in large type across two white slashes">
+<meta name="twitter:card" content="summary_large_image">`;
+};
+
+const partials = { arrow, header, footer, title, slashes, share };
 
 export const htmlPartials = () => ({
   name: 'html-partials',
@@ -63,7 +83,7 @@ export const htmlPartials = () => ({
     handler: (html) =>
       html.replace(/<!-- @(\w+)(?: (.+?))? -->/g, (_, name, value = '') => {
         if (!partials[name]) throw new Error(`Unknown partial: ${name}`);
-        return partials[name](value);
+        return partials[name](value, html);
       }),
   },
 });
