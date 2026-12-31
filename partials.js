@@ -24,10 +24,10 @@ const header = (current) => {
   const tag = current === 'resume' ? 'p' : 'h1';
   return `
 <a class="skip-link" href="#main">Skip to main content</a>
-<header class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3 px-gutter pt-10 print:hidden">
-  <div class="flex flex-wrap items-baseline gap-x-2.5 text-[clamp(1.5rem,1rem+2.4vw,2rem)] font-bold leading-none tracking-tightest">
+<header class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 px-gutter pt-10 print:hidden">
+  <div class="flex flex-wrap items-baseline gap-x-[.3em] text-[clamp(1.5rem,1rem+2.4vw,2rem)] font-bold leading-none tracking-tightest">
     <a class="inline-flex min-h-11 items-baseline" href="/"><span>caleb</span> <span class="text-[1.25em] leading-[.95]">LIKENS</span></a>
-    <${tag} class="capitalize"><span aria-hidden="true">// </span>${current}</${tag}>
+    <${tag} class="flex gap-x-[.24em]"><span aria-hidden="true">//</span>${current}</${tag}>
   </div>
   <nav aria-label="Main">
     <ul class="-mx-1 flex flex-wrap gap-x-[clamp(.125rem,1.95vw,1.75rem)] text-[1.375rem] tracking-[-.06em]">
