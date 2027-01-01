@@ -27,7 +27,7 @@ const header = (current) => {
 <header class="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 px-gutter pt-10 print:hidden">
   <div class="flex flex-wrap items-baseline gap-x-[.3em] text-[clamp(1.5rem,1rem+2.4vw,2rem)] font-bold leading-none tracking-tightest">
     <a class="inline-flex min-h-11 items-baseline" href="/"><span>caleb</span> <span class="text-[1.25em] leading-[.95]">LIKENS</span></a>
-    <${tag} class="flex gap-x-[.24em]"><span aria-hidden="true">//</span>${current}</${tag}>
+    <${tag} class="slashed"><span aria-hidden="true">//</span>${current}</${tag}>
   </div>
   <nav aria-label="Main">
     <ul class="-mx-1 flex flex-wrap gap-x-[clamp(.125rem,1.95vw,1.75rem)] text-[1.375rem] tracking-[-.06em]">
@@ -48,7 +48,7 @@ ${navLinks(current)}
 </footer>`;
 
 const title = (text) =>
-  `<h2 class="section-title"><span><span aria-hidden="true">// </span>${text}</span></h2>`;
+  `<h2 class="section-title"><span aria-hidden="true">//</span>${text}</h2>`;
 
 // One slash per website. The zero-width spaces let the row wrap.
 const slashes = (count) =>

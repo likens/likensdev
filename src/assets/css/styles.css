@@ -123,12 +123,12 @@ a {
 	.skip-link {
 		@apply absolute left-4 top-2 z-50 -translate-y-24 bg-white px-4 py-3 text-lg text-black focus:translate-y-0 print:hidden;
 	}
-	.section-title {
-		@apply flex items-center gap-5 text-section font-bold tracking-[-.06em];
+	/* Text after a //, with the same gap everywhere */
+	.slashed {
+		@apply flex gap-x-[.24em];
 	}
-	.section-title::after {
-		@apply h-1 flex-1 content-[''];
-		background: linear-gradient(to right, var(--text-color), var(--background-color));
+	.section-title {
+		@apply slashed text-section font-bold tracking-tightest;
 	}
 
 	/* A slash-shaped window onto an image. The image leans back so it stays upright. */
