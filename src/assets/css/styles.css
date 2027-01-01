@@ -298,28 +298,22 @@ a {
     a {
         color: var(--black);
     }
-    .resume {
-		grid-template-columns: .6fr .4fr;
+	/* Without this, printing as the page opens can catch the fade at its start and give a blank page */
+	.master {
+		animation: none;
+	}
+	.resume {
+		grid-template-columns: .64fr .36fr;
 		grid-template-areas: "intro intro"
-							"experience education"
-							"experience technical"
-							"experience professional";
-    }
-    .resume-intro {
-        grid-area: intro;
-    }
-    .resume-experience {
-        grid-area: experience;
-    }
-    .resume-education {
-        grid-area: education;
-    }
-    .resume-technical {
-        grid-area: technical;
-        transform: translateY(-85px);
-    }
-    .resume-professional {
-        grid-area: professional;
-        transform: translateY(-170px);
-    }
+							"experience aside";
+	}
+	.resume-intro {
+		grid-area: intro;
+	}
+	.resume-experience {
+		grid-area: experience;
+	}
+	.resume-aside {
+		grid-area: aside;
+	}
 }
