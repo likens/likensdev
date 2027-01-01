@@ -6,5 +6,7 @@
     "directory": "./dist",
     // Show 404.html for addresses that don't exist
     "not_found_handling": "404-page"
-  }
+  },
+  // Needed for preview builds of branches other than main
+  "previews": {}
 }
